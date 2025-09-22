@@ -28,6 +28,19 @@
     double doubleQuotient = doubleOperandA / doubleOperandB;
     System.out.println("The quotient of " + doubleOperandA + " and " + doubleOperandB + " is " + doubleQuotient);
 
+    //Variable Declaration practice
+     // Number of kids in your family
+     int childCount = 4;
+     // Is it raining?
+     boolean isRaining = false;
+     // The price for a gallon of gas
+     double gasPrice = 2.99;
+     // Your favorite number
+     int favNumber = 23;
+     // Your birth month
+     int birthMonth = 2;
+     // Your full name
+     String fullName = "John Doe";
 
 
 
